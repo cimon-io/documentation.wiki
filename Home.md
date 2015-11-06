@@ -2,7 +2,7 @@
 
 Cimon is a platform for building your applications and running staging servers.
 
-.cimon.yml file describes the application settings and services needed for the build execution. It may consist of the following sections.
+.cimon.yml file describes the application settings and services needed for the build and test execution. It may consist of the following sections.
 
 ## Services
 In this section you can list all services needed to build and test the application, and their Docker images. For example:
@@ -21,14 +21,15 @@ If the service data needs to be cashed in between builds, you can include such s
             - /var/lib/postgresql/data
 If you need to install additional tools to go with the service, you can list them under the **build** entry of the corresponding service. They will be executed before the start of the service just once, and cached for the future builds.
 
-    rails:
-       from: ruby:2.1.1
-       cache:
-         - /bundle
-         - /app/public/assets
-       build:
-         - apt-get update
-         - gem install bundler
+    services:
+       rails:
+          from: ruby:2.1.1
+          cache:
+           - /bundle
+           - /app/public/assets
+          build:
+           - apt-get update
+           - gem install bundler
 
 ## Test
 The mandatory entries in the processes sections are the following:
@@ -37,4 +38,4 @@ The mandatory entries in the processes sections are the following:
 
   * **folder**. Location of the application source code.
 
-  * **cmd**. 
+  * **cmd**.
