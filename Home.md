@@ -68,22 +68,22 @@ The location for dependencies to be available to the application can be indicate
 This section includes the list of servers and dependencies, needed for the staging environment to work properly. For example.
 
     staging:
-        prepare:
+      prepare:
         - bundler --version
         - bundle install --path /bundle
         - bin/rake db:create db:migrate db:seed
         - bin/rake assets:precompile
-        service: rails
-        dependencies: [postgresql, redis]
-        folder: /app
-        cmd: foreman start
-        port: 80
-        env:
+      service: rails
+      dependencies: [postgresql, redis]
+      folder: /app
+      cmd: foreman start
+      port: 80
+      env:
         - RAILS_ENV=production
         - RACK_ENV=production
         - PORT=80
         - MAIL_ERRORS_TO=termsdev@cssum.net
         - ADMIN_USER=admin
-       except: []
-       only: master
-       dependencies: [cached_postgresql, cached_redis]
+      except: []
+      only: master
+      dependencies: [cached_postgresql, cached_redis]
