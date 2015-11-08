@@ -41,9 +41,13 @@ The following sections describe processes. The mandatory entries in the processe
 
 ## Test
 
-You can specify all tasks needed for tests to run properly, and install all dependencies needed to provide a constistent envoronment for the tests under the **prepare** entry. This entry is optional.
+You can specify all tasks needed for tests to run properly, and install all dependencies needed to provide a consistent environment for the tests under the **prepare** entry. This entry is optional. For example.
 
-The location for dependencies to be available for to the application can be indicated in the **dependencies** entry. This entry is optional.
+    test:
+       prepare:
+         - bundle install --path /bundle
+
+The location for dependencies to be available to the application can be indicated in the **dependencies** entry. This entry is optional.
 
 **env**. Environmental variables.
 
@@ -59,4 +63,10 @@ The location for dependencies to be available for to the application can be indi
 **env**. Environmental variables.
 
 ## Staging
-This section includes the list of servers and dependencies, needed for the staging environment to work properly.
+This section includes the list of servers and dependencies, needed for the staging environment to work properly. For example.
+
+    staging:
+       <<: *server
+       except: []
+       only: master
+       dependencies: [cached_postgresql, cached_redis]
