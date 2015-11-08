@@ -77,7 +77,10 @@ This section includes the list of servers and dependencies, needed for the stagi
       dependencies: [postgresql, redis]
       folder: /app
       cmd: foreman start
-      port: 80
+      ports:
+        - 80
+        - 3000
+        - 3001
       env:
         - RAILS_ENV=production
         - RACK_ENV=production
