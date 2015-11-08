@@ -37,7 +37,7 @@ The following sections describe processes. The mandatory entries in the processe
 
   * **folder**. Location of the application source code.
 
-  * **cmd**. The application starts from thid location.
+  * **cmd**. The application starts from this location.
 
 ## Test
 
