@@ -31,11 +31,32 @@ If you need to install additional tools to go with the service, you can list the
            - apt-get update
            - gem install bundler
 
-## Test
-The mandatory entries in the processes sections are the following:
+The following sections describe processes. The mandatory entries in the processes sections are the following:
 
   * **service**. Services from the **services** section, which are required to start the application, are listed.
 
   * **folder**. Location of the application source code.
 
-  * **cmd**.
+  * **cmd**. The application starts from thid location.
+
+## Test
+
+You can specify all tasks needed for tests to run properly, and install all dependencies needed to provide a constistent envoronment for the tests under the **prepare** entry. This entry is optional.
+
+The location for dependencies to be available for to the application can be indicated in the **dependencies** entry. This entry is optional.
+
+**env**. Environmental variables.
+
+## Server
+**except**. Optional.
+
+**prepare**. Optional. All tasks, databases, and dependencies, that need to be prepared for the server to work as expected.
+
+**dependencies**. Optional. Location of dependencies.
+
+**port**. Optional The address, which Cimon can make available online.
+
+**env**. Environmental variables.
+
+## Staging
+This section includes the list of servers and dependencies, needed for the staging environment to work properly.
