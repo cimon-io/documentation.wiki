@@ -31,6 +31,8 @@ If you need to install additional tools to go with the service, you can list the
            - apt-get update
            - gem install bundler
 
+## Processes
+
 The following sections describe processes. The mandatory entries in the processes sections are the following:
 
   * **service**. Services from the **services** section, which are required to start the application, are listed.
@@ -39,7 +41,7 @@ The following sections describe processes. The mandatory entries in the processe
 
   * **cmd**. The application starts from this location.
 
-## Test
+### Test
 
 You can specify all tasks needed for tests to run properly, and install all dependencies needed to provide a consistent environment for the tests under the **prepare** entry. This entry is optional. For example.
 
@@ -51,7 +53,7 @@ The location for dependencies to be available to the application can be indicate
 
 **env**. Environmental variables.
 
-## Server
+### Server
 **except**. Optional.
 
 **prepare**. Optional. All tasks, databases, and dependencies, that need to be prepared for the server to work as expected.
@@ -62,7 +64,7 @@ The location for dependencies to be available to the application can be indicate
 
 **env**. Environmental variables.
 
-## Staging
+### Staging
 This section includes the list of servers and dependencies, needed for the staging environment to work properly. For example.
 
     staging:
