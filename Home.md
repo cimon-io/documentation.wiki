@@ -116,4 +116,4 @@ The optional entries in the processes section are the following.
       only: master
       dependencies: [cached_postgresql, cached_redis]
 
-For more information, see [Use Cases](https://github.com/cimon-io/documentation.wiki.git/).
+For more information, see [Use Cases](https://github.com/cimon-io/documentation/wiki/Use_Cases).
