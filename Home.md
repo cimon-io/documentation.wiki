@@ -115,3 +115,5 @@ The optional entries in the processes section are the following.
       except: []
       only: master
       dependencies: [cached_postgresql, cached_redis]
+
+For more information, see [Use Cases] (/Use_Cases/).
