@@ -41,31 +41,56 @@ The following sections describe processes. The mandatory entries in the processe
 
   * **cmd**. The application starts from this location.
 
-### Test
+The optional entries in the processes section are the following.
 
-You can specify all tasks needed for tests to run properly, and install all dependencies needed to provide a consistent environment for the tests under the **prepare** entry. This entry is optional. For example.
+* **prepare**. Specify all tasks and databases needed for process to run properly, and install all dependencies needed to provide a consistent environment for the process.
+
+* **dependencies**. The location for dependencies to be available to the application.
+
+* **env**. Environmental variables.
+
+* **except**. Optional.
+
+* **port**. Optional The address, which Cimon can make available online.**
+
+**Below are examples of processes that can be described in .yml file.**
+
+#### Test
 
     test:
-       prepare:
+      prepare:
          - bundle install --path /bundle
+         - bin/rake db:create
+      service: rails
+      dependencies: [postgresql, redis]
+      folder: /app
+      cmd: bin/rspec
+      env:
+         - RAILS_ENV=test
+         - RACK_ENV=test
 
-The location for dependencies to be available to the application can be indicated in the **dependencies** entry. This entry is optional.
+#### Server
 
-**env**. Environmental variables.
+     server: &server
+        except: master
+        prepare:
+          - bundler --version
+          - bundle install --path /bundle
+          - bin/rake db:create db:migrate db:seed
+          - bin/rake assets:precompile
+        service: rails
+     dependencies: [postgresql, redis]
+     folder: /app
+     cmd: foreman start
+     port: 80
+     env:
+       - RAILS_ENV=production
+       - RACK_ENV=production
+       - PORT=80
+       - MAIL_ERRORS_TO=termsdev@cssum.net
+       - ADMIN_USER=admin
 
-### Server
-**except**. Optional.
-
-**prepare**. Optional. All tasks, databases, and dependencies, that need to be prepared for the server to work as expected.
-
-**dependencies**. Optional. Location of dependencies.
-
-**port**. Optional The address, which Cimon can make available online.
-
-**env**. Environmental variables.
-
-### Staging
-This section includes the list of servers and dependencies, needed for the staging environment to work properly. For example.
+#### Staging
 
     staging:
       prepare:
