@@ -1,4 +1,4 @@
-# Configuration overview
+# Configuration File Overview
 
 Cimon is a platform for building your applications and running staging servers.
 
@@ -31,6 +31,8 @@ If you need to install additional tools to go with the service, you can list the
            - apt-get update
            - gem install bundler
 
+__Please note, that with Cimon you can use any kind of services available for Linux.__
+
 ## Processes
 
 The following sections describe processes. The mandatory entries in the processes sections are the following:
@@ -43,14 +45,14 @@ The following sections describe processes. The mandatory entries in the processe
 
 The optional entries in the processes section are the following.
 
-* **prepare**. Specify all tasks and databases needed for process to run properly, and install all dependencies needed to provide a consistent environment for the process.
+* **prepare**. Specify all commands to be executed every time you run the tests.
 
 * **dependencies**. The location for dependencies to be available to the application.
 
 * **env**. Environmental variables.
 
-* **except**. Optional.
+* **except**
 
-* **port**. Optional The address, which Cimon can make available online.**
+* **port**. The address, which Cimon can make available online. For details, see [Customizing Ports].
 
 For more information, see [Use Cases](https://github.com/cimon-io/documentation/wiki/Use_Cases).
