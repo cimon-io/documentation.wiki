@@ -10,7 +10,13 @@ In this section you can list all services needed to build and test the applicati
     services:
       postgresql:
          from: postgres
+** Cimon supports all kinds of services available for Linux.**
+
+### cache
+
 If the service data needs to be cashed in between builds, you can include such services in the same list, indicating the folder to be cashed under the **cache** entry.
+
+This folder path goes to the project root.
 
     services:
        postgresql:
@@ -19,6 +25,11 @@ If the service data needs to be cashed in between builds, you can include such s
           from: postgres
           cashe:
             - /var/lib/postgresql/data
+
+Services for each process are cached in a separate folder.
+
+### build
+
 If you need to install additional tools to go with the service, you can list them under the **build** entry of the corresponding service. They will be executed before the start of the service just once, and cached for the future builds.
 
     services:
