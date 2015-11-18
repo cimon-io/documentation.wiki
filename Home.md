@@ -4,4 +4,4 @@
 
 [Configuration File Overview](https://github.com/cimon-io/documentation/wiki/Configuration-File-Overview)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Mandatory Processes Entries](https://github.com/cimon-io/documentation/wiki/Mandatory-Processes-Entries)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Processes Mandatory Entries](https://github.com/cimon-io/documentation/wiki/Processes-Mandatory-Entries)
