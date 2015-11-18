@@ -1,4 +1,4 @@
-# Configuring Your Build and Tests
+# Configuring Your Builds and Tests
 
 .cimon.yml file describes the application settings, and services needed for the build and test execution. It may consist of the following sections.
 
