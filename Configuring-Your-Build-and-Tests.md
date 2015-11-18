@@ -1,8 +1,6 @@
-# Configuration File Overview
+# Configuring Your Build and Tests
 
-Cimon is a platform for building your applications and running staging servers.
-
-.cimon.yml file describes the application settings and services needed for the build and test execution. It may consist of the following sections.
+.cimon.yml file describes the application settings, and services needed for the build and test execution. It may consist of the following sections.
 
 ## Services
 In this section you can list all services needed to build and test the application, and their Docker images. For example:
