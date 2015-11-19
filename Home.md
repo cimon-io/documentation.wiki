@@ -15,3 +15,5 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Setting Up Environment](https://github.com/cimon-io/documentation/wiki/Setting-Up-Environment)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Configuring Ports](https://github.com/cimon-io/documentation/wiki/Configuring-Ports)
+
+[Creating a New Project in Simon](https://github.com/cimon-io/documentation/wiki/Creating-a-New-Project-in-Simon)
