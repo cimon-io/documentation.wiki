@@ -1,4 +1,4 @@
-# Processes Mandatory Entries
+# Required Processes Settings
 
 ## service
 
