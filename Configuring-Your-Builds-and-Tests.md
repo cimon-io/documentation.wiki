@@ -60,8 +60,6 @@ The optional entries in the processes section are the following.
 
 * **env**. Environmental variables.
 
-* **except**
-
 * **port**. The address, which Cimon can make available online. For details, see [Configuring Ports] (https://github.com/cimon-io/documentation/wiki/Configuring-Ports).
 
 For more information, see [Use Cases](https://github.com/cimon-io/documentation/wiki/Use_Cases).
