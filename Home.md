@@ -8,4 +8,6 @@
      - [Dependencies](Dependencies)
      - [Setting Up Environment](Setting-Up-Environment)
      - [Configuring Ports](Configuring-Ports)
+   * [Passed and Failed Processes](Passed-and-Failed-Processes)
  - [Creating a New Project in Simon](Creating-a-New-Project-in-Simon)
+ - [Managing Notifications](Managing-Notifications)
