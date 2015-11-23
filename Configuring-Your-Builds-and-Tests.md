@@ -44,22 +44,4 @@ __Please note, that with Cimon you can use any kind of services available for Li
 
 ## Processes
 
-The following sections describe processes. The mandatory entries in the processes sections are the following:
-
-  * **service**. Services from the **services** section, which are required to start the application, are listed.
-
-  * **folder**. Location of the application source code.
-
-  * **cmd**. The application starts from this location.
-
-The optional entries in the processes section are the following.
-
-* **prepare**. Specify all commands to be executed every time you run the tests.
-
-* **dependencies**. The location for dependencies to be available to the application.
-
-* **env**. Environmental variables.
-
-* **port**. The address, which Cimon can make available online. For details, see [Configuring Ports] (https://github.com/cimon-io/documentation/wiki/Configuring-Ports).
-
-For more information, see [Use Cases](https://github.com/cimon-io/documentation/wiki/Use_Cases).
+The following sections identifies [required](Optional-Settings-of-Processes) and [optional](Optional-Settings-of-Processes) processes.

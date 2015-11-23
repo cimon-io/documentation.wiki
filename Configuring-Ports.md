@@ -1,5 +1,11 @@
 # Configuring Ports
+<!-- TOC depth:6 withLinks:1 updateOnSave:1 orderedList:0 -->
 
+- [Configuring Ports](#configuring-ports)
+	- [port/ports entry](#portports-entry)
+	- [Creating subdomains](#creating-subdomains)
+	- [Correlation between Ports and Build Outcomes](#correlation-between-ports-and-build-outcomes)
+<!-- /TOC -->
 ## port/ports entry
 In the **Processes** sections, there can be a **port** or **ports** entry. For example:
 
