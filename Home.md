@@ -16,4 +16,4 @@
    * [Work with Submodules](Work-with-Submodules)
  - [FAQ](FAQ)
    *  [Can I Perform Staging in Master Branch](Perform-Staging-in-Master-Branch)
-   *  [Create a few Child Processes within a Process](Create-Separate-Child-Processes-within-a-Process)
+   *  [Create a few Child Processes within a Process](Can-I-Create-Separate-Child-Processes-within-a-Process)
