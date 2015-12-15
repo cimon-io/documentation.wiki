@@ -1,4 +1,4 @@
-# Create a Docker Image for Cimon
+# Creating a Docker Image for Cimon
 
 You can build and deploy Docker images to use with Cimon.
     <ol>

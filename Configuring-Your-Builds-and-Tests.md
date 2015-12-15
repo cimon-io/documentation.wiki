@@ -8,7 +8,7 @@ In this section you can list all services needed to build and test the applicati
     services:
       postgresql:
          from: postgres
-** Cimon supports all kinds of services available for Linux.**
+**Cimon supports all kinds of services available for Linux.**
 
 ### cache
 
