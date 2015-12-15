@@ -1,11 +1,11 @@
 # Configuring Ports
 
 - [Configuring Ports](#configuring-ports)
-	- [port/ports entry](#portports-entry)
-	- [Creating subdomains](#creating-subdomains)
+	- [port/ports Entry](#portports-entry)
+	- [Creating Subdomains](#creating-subdomains)
 	- [Correlation between Ports and Build Outcomes](#correlation-between-ports-and-build-outcomes)
 
-## port/ports entry
+## port/ports Entry
 In the **Processes** sections, there can be a **port** or **ports** entry. For example:
 
     server:
@@ -19,7 +19,7 @@ or
 
 This can be taken into account when referring to ports from the .yml file. You сan include both **port** and **ports** options in your code.
 
-## Creating subdomains
+## Creating Subdomains
 Each port has its own subdomain. For example:
 
     61356ci.cimon.pub:80

@@ -1,6 +1,6 @@
-# Can I Create Separate Child Processes within a Process
+# Can I Create Separate Child Processes within a Process?
 
-No. It is impossible to create to separate child processes, and make one of them refer to another.
+No. It is impossible to create separate child processes and make one of them refer to another.
 
 Cimon supports Foreman that allows you to run run several processes within your application.
     <ol>
