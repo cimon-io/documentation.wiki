@@ -1,3 +1,5 @@
+# About Cimon
+
 Cimon is a platform for building your applications and running staging servers.
 
 With Cimon, you can:
