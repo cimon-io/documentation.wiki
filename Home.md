@@ -15,5 +15,5 @@
    * [Create a Docker Image for Cimon](Create-a-Docker-Image-for-Cimon)
    * [Work with Submodules](Work-with-Submodules)
  - [FAQ](FAQ)
-   *  [Can I Perform Staging in Master Branch?](Perform-Staging-in-Master-Branch)
-   *  [Create a few Child Processes within a Process](Can-I-Create-Separate-Child-Processes-within-a-Process)
+   *  [Can I Perform Staging in Master Branch?](Can-I-Perform-Staging-in-a-Master-Branch)
+   *  [Can I Create Separate Child Processes within a Process?](Can-I-Create-Separate-Child-Processes-within-a-Process)
