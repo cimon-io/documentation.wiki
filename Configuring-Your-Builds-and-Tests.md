@@ -44,4 +44,4 @@ __Please note, that with Cimon you can use any kind of services available for Li
 
 ## Processes
 
-The following sections identifies [required](Optional-Settings-of-Processes) and [optional](Optional-Settings-of-Processes) processes.
+The following sections identifies [processes settings](Processes-Settings).
