@@ -3,7 +3,7 @@
  - [About Cimon](About-Cimon)
  - [Configuring Your Builds and Tests](Configuring-Your-Builds-and-Tests)
    * [Required Settings of Processes](Required-Settings-of-Processes)
-   * [Optional Settings of Processes](Optional-Settings-of-Processes)
+   * [Processes Settings](Processes-Settings)
      - [Preparing for Tests](Preparing-for-Tests)
      - [Dependencies](Dependencies)
      - [Setting Up Environment](Setting-Up-Environment)
